@@ -1,0 +1,1672 @@
+{
+  "lean": "leanprover/lean4:v4.35.0",
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "upstream": {
+    "PrimeNumberTheoremAnd": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/a4fb6989b07e9c76b511807ae93e33e25b820e9b",
+    "SchoenfeldRH": "https://github.com/AndrewVSutherland/schoenfeld-rh-lean/tree/0e52d7b1a83fb548f6395546828a923a2e3d9627",
+    "FormalConjectures": "https://github.com/google-deepmind/formal-conjectures/tree/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af"
+  },
+  "files": [
+    {
+      "module": "Bands470",
+      "path": "Bands470.lean",
+      "lines": 135,
+      "sha256": "6a0efb2ebd376725006fac20dd5c75784a83cc9be7ef00525af79fd783ca20f5",
+      "imports": [
+        "Weird470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Cases470",
+      "path": "Cases470.lean",
+      "lines": 158,
+      "sha256": "fe065c96d8e7a0f270cb830188afd9ff6161a1081c75d41146184ab22eda8cfb",
+      "imports": [
+        "DeficientCountedVariance",
+        "Tune470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Challenge",
+      "path": "Challenge.lean",
+      "lines": 23,
+      "sha256": "ca51d689f5f3a35c81e5a620805076380711f7edfde66a984676f6fcb1517d57",
+      "imports": [
+        "Mathlib.NumberTheory.FactorisationProperties",
+        "Mathlib.NumberTheory.LSeries.RiemannZeta"
+      ],
+      "origin": "Comparator entry point"
+    },
+    {
+      "module": "Checks.Statement",
+      "path": "Checks/Statement.lean",
+      "lines": 28,
+      "sha256": "ceb65455be4d48105be56144b0384248e177f779ee857414a2bb48edfa071319",
+      "imports": [
+        "Mathlib.NumberTheory.FactorisationProperties",
+        "Mathlib.NumberTheory.LSeries.RiemannZeta"
+      ],
+      "origin": "Statement check"
+    },
+    {
+      "module": "Checks.Verify",
+      "path": "Checks/Verify.lean",
+      "lines": 14,
+      "sha256": "23d429b0773a8ff00e92a2bd1a9a16115bfa501cb1d511332eda83c169c56d0b",
+      "imports": [
+        "Checks.Statement",
+        "RH470"
+      ],
+      "origin": "Statement check"
+    },
+    {
+      "module": "Damped470",
+      "path": "Damped470.lean",
+      "lines": 111,
+      "sha256": "0daede92e355afb05ad5bff383fe7a77bacc59091d0438b85022fa410a4e486a",
+      "imports": [
+        "Weird470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientChainGrowth",
+      "path": "DeficientChainGrowth.lean",
+      "lines": 296,
+      "sha256": "3d2095d3c97802cfa075e2a047d83f7eb1a5b91d520817105f3cdb914ee1f785",
+      "imports": [
+        "DeficientCutBudgets"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientCollision",
+      "path": "DeficientCollision.lean",
+      "lines": 611,
+      "sha256": "70d1f3bfef1b2af5e3fbf8d332b670f3394a3131d1ee8a647af6ed13a13d56b7",
+      "imports": [
+        "DeficientOverlap",
+        "Mathlib.NumberTheory.Harmonic.Bounds"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientContinuation",
+      "path": "DeficientContinuation.lean",
+      "lines": 393,
+      "sha256": "a4b2ce45a251bc633e0963d552f34d6b4aec0f2dec3f1f37be6e576d1d399931",
+      "imports": [
+        "DeficientExceptional"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientCountedVariance",
+      "path": "DeficientCountedVariance.lean",
+      "lines": 33,
+      "sha256": "d024b44ddeab13e6db6ed6a693cab9d0a36fdf8068a90cc20450afb346cbecc9",
+      "imports": [
+        "DeficientEllipticClose"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientCutBudgets",
+      "path": "DeficientCutBudgets.lean",
+      "lines": 464,
+      "sha256": "cadabe16d9e4920e270c2c7250f418d8bb11de9c6bb7c5cc56051217ada62d74",
+      "imports": [
+        "DeficientPrefix",
+        "DeficientTagRatios"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEllipticClose",
+      "path": "DeficientEllipticClose.lean",
+      "lines": 5692,
+      "sha256": "2b4d9e1429b5d6de04ad4307244e151099c478b9131bda597efc23b8503c4e77",
+      "imports": [
+        "DeficientEllipticClosePart1",
+        "DeficientEllipticUpper",
+        "DeficientFifthPrimeElliptic"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEllipticClosePart1",
+      "path": "DeficientEllipticClosePart1.lean",
+      "lines": 8144,
+      "sha256": "3b9c8e2d1c4340fc10a9e25df87e6ea5df9f9e1cd5a3308c6895b325d0f6fd18",
+      "imports": [
+        "DeficientEllipticUpper",
+        "DeficientFifthPrimeElliptic"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEllipticLink",
+      "path": "DeficientEllipticLink.lean",
+      "lines": 264,
+      "sha256": "c104ff30ba68e05422fa4b5e80c064471df2cda0dd197b1bacf57819fafbc8de",
+      "imports": [
+        "Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point",
+        "Mathlib.FieldTheory.Finite.Basic",
+        "Mathlib.GroupTheory.OrderOfElement"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEllipticMiddle",
+      "path": "DeficientEllipticMiddle.lean",
+      "lines": 8061,
+      "sha256": "5deebe613e7abe5764d99a3fdc376df5169fa915ad892f036c1784e32091e948",
+      "imports": [
+        "DeficientEllipticSuffix"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEllipticSuffix",
+      "path": "DeficientEllipticSuffix.lean",
+      "lines": 2189,
+      "sha256": "44cd2432d40378638d172ba2a8cb2c6807c6b714cdec7e2d4746f5af613e46ea",
+      "imports": [
+        "DeficientEllipticTerminal"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEllipticTerminal",
+      "path": "DeficientEllipticTerminal.lean",
+      "lines": 473,
+      "sha256": "10fd9137887562ff619c1d4a3838d7be4bd9dc49affb0892bc4f0aef900eae5a",
+      "imports": [
+        "DeficientEllipticLink",
+        "Mathlib.NumberTheory.LucasPrimality",
+        "Mathlib.Tactic.NormNum.Prime",
+        "Mathlib.Tactic.ReduceModChar"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEllipticUpper",
+      "path": "DeficientEllipticUpper.lean",
+      "lines": 4430,
+      "sha256": "db05ead8d9bef05cc391d163306bab4fd535d57cb49c7b3b23c05ded3085bd2b",
+      "imports": [
+        "DeficientEllipticMiddle",
+        "DeficientEllipticUpperPart1"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEllipticUpperPart1",
+      "path": "DeficientEllipticUpperPart1.lean",
+      "lines": 8433,
+      "sha256": "2fec08682e28af57f130f3cd3504f00c3eb831c5abcdd8985414a39911a1e559",
+      "imports": [
+        "DeficientEllipticMiddle"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientEntrance",
+      "path": "DeficientEntrance.lean",
+      "lines": 525,
+      "sha256": "ddd211e1cd9acfa5f37bcc7f80b3305d24a114f9222433421ddb51d7894e4c6c",
+      "imports": [
+        "DeficientContinuation",
+        "Mathlib.Analysis.Real.Pi.Bounds"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientExceptional",
+      "path": "DeficientExceptional.lean",
+      "lines": 708,
+      "sha256": "260be1238949a99fefc911e0e0a908c68b885cce33496975c27da1ad4ec8dfc6",
+      "imports": [
+        "DeficientMeasure"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientFifthPrime",
+      "path": "DeficientFifthPrime.lean",
+      "lines": 648,
+      "sha256": "6281056ea9dccd9d480508a6918b8049d48348aa14bf3aebfaca1192e6559812",
+      "imports": [
+        "DeficientFourthPrime",
+        "Mathlib.FieldTheory.Finite.Basic"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientFifthPrimeElliptic",
+      "path": "DeficientFifthPrimeElliptic.lean",
+      "lines": 4823,
+      "sha256": "1cedc77d5c8a169567b33da8c99315257f001d7474cca205da3b005faed9fb84",
+      "imports": [
+        "DeficientEllipticLink",
+        "DeficientFifthPrime"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientFinalPrime",
+      "path": "DeficientFinalPrime.lean",
+      "lines": 431,
+      "sha256": "7db34dac9151020e46f863961eab2ade0b75c3274a017923b9e3ffb7fb32d994",
+      "imports": [
+        "DeficientEntrance",
+        "DeficientTerminal"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientFirstPrime",
+      "path": "DeficientFirstPrime.lean",
+      "lines": 180,
+      "sha256": "a58614b60ab1973eec78dace983c0a9692c5d6ee1e5de093a8be6236b74e7cec",
+      "imports": [
+        "DeficientLiteralEntrance",
+        "Mathlib.NumberTheory.LucasPrimality",
+        "Mathlib.Tactic.ReduceModChar"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientFourthPrime",
+      "path": "DeficientFourthPrime.lean",
+      "lines": 1807,
+      "sha256": "eb252ed2b0c4c126bd4c9b4dd23f36cd5447dc6a83ee6d7dd2d01d28a7e625f2",
+      "imports": [
+        "DeficientThirdPrime"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientLiteralEntrance",
+      "path": "DeficientLiteralEntrance.lean",
+      "lines": 237,
+      "sha256": "c6f00304a129d7293d7f3f58b227b9d37f847d8082c8ecbe6582519b35f46824",
+      "imports": [
+        "DeficientPrimeCount"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientMeasure",
+      "path": "DeficientMeasure.lean",
+      "lines": 347,
+      "sha256": "827e22192bbd6a652f8f790c89d25a541ddefe8e488b85257a5a938a609d0583",
+      "imports": [
+        "DeficientCollision"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientOverlap",
+      "path": "DeficientOverlap.lean",
+      "lines": 229,
+      "sha256": "f6fcd2e07534abdd15b84a72ed315a21827985f30986cf87fb7ed39f6a3fc27d",
+      "imports": [
+        "Mathlib.Analysis.Complex.ExponentialBounds",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.NumberTheory.ArithmeticFunction.Misc",
+        "Mathlib.NumberTheory.Chebyshev",
+        "Mathlib.NumberTheory.FactorisationProperties",
+        "Mathlib.Tactic"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientPrefix",
+      "path": "DeficientPrefix.lean",
+      "lines": 284,
+      "sha256": "1a507e90d30b381d92ee2389885ced024df74b74aae7578c63d9f0d4d6287f3c",
+      "imports": [
+        "DeficientTerminal"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientPrimeCount",
+      "path": "DeficientPrimeCount.lean",
+      "lines": 147,
+      "sha256": "165c9823a657e14d5a6ecc96606f175a191d105de892fce0438984387cb16e3f",
+      "imports": [
+        "DeficientTunedLists"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientSecondPrime",
+      "path": "DeficientSecondPrime.lean",
+      "lines": 412,
+      "sha256": "54651fe1f21de9ffe7252d55b2262d1194f7098c93bace2714049b97c8d7f3a6",
+      "imports": [
+        "DeficientFirstPrime"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientSeedAssembly",
+      "path": "DeficientSeedAssembly.lean",
+      "lines": 400,
+      "sha256": "ba53ba4060eeef4afb89196b896bb9c2d6c6ec9d41331f4c5b4d257e6c575f91",
+      "imports": [
+        "DeficientChainGrowth",
+        "DeficientFinalPrime"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientTagRatios",
+      "path": "DeficientTagRatios.lean",
+      "lines": 441,
+      "sha256": "228f0f7a4ccce7d49a4b5a16907eb5323604070b047c3f0ca27410d7f4a64885",
+      "imports": [
+        "DeficientTagged",
+        "Mathlib.Analysis.SpecialFunctions.Log.Base"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientTagged",
+      "path": "DeficientTagged.lean",
+      "lines": 321,
+      "sha256": "ac0ec346d5fc3655703a4adb248f8e9fb7c818d20e77255b3afb59bfd1ce3492",
+      "imports": [
+        "DeficientEntrance"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientTerminal",
+      "path": "DeficientTerminal.lean",
+      "lines": 272,
+      "sha256": "c984440913d4236d5da80ced135d5215c49a9a9852d62cb2ddf9ce187ce5388d",
+      "imports": [
+        "PropagatedGaps"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientThirdPrime",
+      "path": "DeficientThirdPrime.lean",
+      "lines": 758,
+      "sha256": "b6f8967221297aeabbcffd44f4a86876613a62c9b420a6c24d2b7c75534b6834",
+      "imports": [
+        "DeficientSecondPrime"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "DeficientTunedLists",
+      "path": "DeficientTunedLists.lean",
+      "lines": 433,
+      "sha256": "f65d3d6033797589714014db2eb21b5e0e16026152a9839ea91e40936b8e222a",
+      "imports": [
+        "DeficientSeedAssembly",
+        "Mathlib.Data.List.GetD"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Finish470",
+      "path": "Finish470.lean",
+      "lines": 72,
+      "sha256": "1893c85cf642d6d631461d03c3c70a9763e83beee976681adc5350099d2f64f5",
+      "imports": [
+        "Bands470",
+        "Seed470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Form470",
+      "path": "Form470.lean",
+      "lines": 78,
+      "sha256": "28c14638e49dfeabb7366751cbd415123d010525bfc549abe2943d39c0badb8b",
+      "imports": [
+        "DeficientPrimeCount",
+        "Seed470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Algebra.Order.Floor.Ring",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Algebra/Order/Floor/Ring.lean",
+      "lines": 21,
+      "sha256": "dc4f212bf46352e3b9f6f2cd229a7c5b989ad1b92ee600e50cabd6865f19b099",
+      "imports": [
+        "Mathlib.Algebra.Order.Floor.Ring"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Algebra/Order/Floor/Ring.lean",
+      "upstream_sha256": "dc4f212bf46352e3b9f6f2cd229a7c5b989ad1b92ee600e50cabd6865f19b099"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Calculus.Deriv.Polynomial",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Calculus/Deriv/Polynomial.lean",
+      "lines": 55,
+      "sha256": "22b9b94aa6b61755dc1d361fb6b980f97117a623f78cfa96bb2c4fa99f57c70c",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.Polynomial",
+        "Mathlib.Analysis.Calculus.LogDeriv",
+        "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Calculus/Deriv/Polynomial.lean",
+      "upstream_sha256": "22b9b94aa6b61755dc1d361fb6b980f97117a623f78cfa96bb2c4fa99f57c70c"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.AbsMax",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/AbsMax.lean",
+      "lines": 36,
+      "sha256": "9bb65e2edb20c4a83d35946ae2abd41ca423f17569c33c30bc7bb1bbe607b892",
+      "imports": [
+        "Mathlib.Analysis.Complex.AbsMax"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/AbsMax.lean",
+      "upstream_sha256": "9bb65e2edb20c4a83d35946ae2abd41ca423f17569c33c30bc7bb1bbe607b892"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Basic",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Basic.lean",
+      "lines": 63,
+      "sha256": "8ed7ac38eff609c22d0731d514775796bab399f0750b8266193a346895140b24",
+      "imports": [
+        "Mathlib.Analysis.Complex.Basic"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Basic.lean",
+      "upstream_sha256": "8ed7ac38eff609c22d0731d514775796bab399f0750b8266193a346895140b24"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.BorelCaratheodory",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/BorelCaratheodory.lean",
+      "lines": 54,
+      "sha256": "a803de1efa382c23295f1e87ad5e77cc8c36d3ec44bf1c68f019f3d3b8ae56fb",
+      "imports": [
+        "Mathlib.Analysis.Complex.BorelCaratheodory"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/BorelCaratheodory.lean",
+      "upstream_sha256": "a803de1efa382c23295f1e87ad5e77cc8c36d3ec44bf1c68f019f3d3b8ae56fb"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CanonicalProduct",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.lean",
+      "lines": 282,
+      "sha256": "f5918ff0fb49b8c0ed8a9d1dbe6539dc99e5ae8eff4d5a8d66e9c9450f944c03",
+      "imports": [
+        "Mathlib.Analysis.Analytic.Order",
+        "Mathlib.Analysis.Calculus.LogDerivUniformlyOn",
+        "Mathlib.Analysis.Complex.LocallyUniformLimit",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CanonicalProduct.lean",
+      "upstream_sha256": "f5918ff0fb49b8c0ed8a9d1dbe6539dc99e5ae8eff4d5a8d66e9c9450f944c03"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanBound.lean",
+      "lines": 777,
+      "sha256": "a2e6d11cecd4310ab51815e6bb980f51624beb0d39839e5c89b526af2c385806",
+      "imports": [
+        "Mathlib.Analysis.Calculus.Deriv.MeanValue",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "Mathlib.Analysis.SpecialFunctions.Integrability.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Integral",
+        "Mathlib.MeasureTheory.Integral.Average",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanBound.lean",
+      "upstream_sha256": "a2e6d11cecd4310ab51815e6bb980f51624beb0d39839e5c89b526af2c385806"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanInverseFactorBound",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanInverseFactorBound.lean",
+      "lines": 168,
+      "sha256": "8cc0786aa999c34f58270971a8f3a871b58a32043e0bf50dc077a41d5e4655d1",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanInverseFactorBound.lean",
+      "upstream_sha256": "8cc0786aa999c34f58270971a8f3a871b58a32043e0bf50dc077a41d5e4655d1"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanMajorantBound",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanMajorantBound.lean",
+      "lines": 622,
+      "sha256": "cea9abfb7e82b8256631f308f2b599490d852303df04e951c780c0c91d8c149a",
+      "imports": [
+        "Mathlib.Topology.Algebra.InfiniteSum.Group",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Divisor"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanMajorantBound.lean",
+      "upstream_sha256": "cea9abfb7e82b8256631f308f2b599490d852303df04e951c780c0c91d8c149a"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanProductBound",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanProductBound.lean",
+      "lines": 103,
+      "sha256": "e7a1530af081558533cb2fd9bd35ab5c6c92c30e4f42e0857b7abaad8d40858d",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Exp",
+        "Mathlib.Topology.Algebra.InfiniteSum.Order",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/CartanProductBound.lean",
+      "upstream_sha256": "e7a1530af081558533cb2fd9bd35ab5c6c92c30e4f42e0857b7abaad8d40858d"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Convex",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Convex.lean",
+      "lines": 163,
+      "sha256": "cbd07488134f4389cebc237330080094533c6f9e23ccf8c99ff4b7143a3b7fcb",
+      "imports": [
+        "Mathlib.Analysis.Complex.Convex"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Convex.lean",
+      "upstream_sha256": "cbd07488134f4389cebc237330080094533c6f9e23ccf8c99ff4b7143a3b7fcb"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Divisor",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Divisor.lean",
+      "lines": 363,
+      "sha256": "c58700c9835c4f2323e1746ef26acbd335655e8c68ae5ee6340ce9186f4e4c72",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientRemovable"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Divisor.lean",
+      "upstream_sha256": "c58700c9835c4f2323e1746ef26acbd335655e8c68ae5ee6340ce9186f4e4c72"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorComplement",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorComplement.lean",
+      "lines": 460,
+      "sha256": "761f611c55c40b6ef55d9ac638545593ceb947bf8a826817220e3d8c4c5a4648",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorComplement.lean",
+      "upstream_sha256": "761f611c55c40b6ef55d9ac638545593ceb947bf8a826817220e3d8c4c5a4648"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean",
+      "lines": 384,
+      "sha256": "6f1354205c4b7312f937dc4ea6d613872fb82779af87abc5b1addb2caaf3ab9a",
+      "imports": [
+        "Mathlib.Analysis.Calculus.LogDerivUniformlyOn",
+        "Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorIndex",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.LocallyUniformLimit"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean",
+      "upstream_sha256": "6f1354205c4b7312f937dc4ea6d613872fb82779af87abc5b1addb2caaf3ab9a"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorFiber.lean",
+      "lines": 198,
+      "sha256": "844ffdd4e4e04144494a50cce1ddf4ebf930ce8a7696c2a0b0fcada7410d8c59",
+      "imports": [
+        "Mathlib.Analysis.Analytic.Order",
+        "Mathlib.Analysis.Meromorphic.Divisor",
+        "Mathlib.Analysis.Meromorphic.Order",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorUnits"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorFiber.lean",
+      "upstream_sha256": "844ffdd4e4e04144494a50cce1ddf4ebf930ce8a7696c2a0b0fcada7410d8c59"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorIndex",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorIndex.lean",
+      "lines": 118,
+      "sha256": "e97aa456b5d77aa4ebbc03032252c09e7ba48b791205653fa108e54e25e03428",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CanonicalProduct",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorSupport"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorIndex.lean",
+      "upstream_sha256": "e97aa456b5d77aa4ebbc03032252c09e7ba48b791205653fa108e54e25e03428"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorPartialProductFactor",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorPartialProductFactor.lean",
+      "lines": 198,
+      "sha256": "a412dafbdcc4da3d1f50798a64ffbfca171b166865658dae0b9cfe9167ce03eb",
+      "imports": [
+        "Mathlib.Analysis.Analytic.Order",
+        "Mathlib.Analysis.Analytic.Uniqueness",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorComplement",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorPartialProductFactor.lean",
+      "upstream_sha256": "a412dafbdcc4da3d1f50798a64ffbfca171b166865658dae0b9cfe9167ce03eb"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientConvergence",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorQuotientConvergence.lean",
+      "lines": 528,
+      "sha256": "417322eba6b461a9992559609b7780df6841bb67b3ee52b47d86637b6531ce08",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorPartialProductFactor"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorQuotientConvergence.lean",
+      "upstream_sha256": "417322eba6b461a9992559609b7780df6841bb67b3ee52b47d86637b6531ce08"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientRemovable",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorQuotientRemovable.lean",
+      "lines": 333,
+      "sha256": "0f13f9c7b5b8b804b759e3d581f38f88a4bf7a76c76f7f8b10f0fcdaafb0a966",
+      "imports": [
+        "Mathlib.Analysis.Complex.RemovableSingularity",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorQuotientConvergence"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorQuotientRemovable.lean",
+      "upstream_sha256": "0f13f9c7b5b8b804b759e3d581f38f88a4bf7a76c76f7f8b10f0fcdaafb0a966"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorUnits",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorUnits.lean",
+      "lines": 77,
+      "sha256": "a4a934f86c5a9301336213b9c6f4de8670ae103aeaea17048c2e700282ebe74c",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorIndex",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorUnits.lean",
+      "upstream_sha256": "a4a934f86c5a9301336213b9c6f4de8670ae103aeaea17048c2e700282ebe74c"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ExpPoly.lean",
+      "lines": 397,
+      "sha256": "9f0746ffb029dbbb071dbfcca3b12660b4c459ec6789f4d99e83c1b32eddb3f0",
+      "imports": [
+        "Mathlib.Analysis.Calculus.IteratedDeriv.Defs",
+        "Mathlib.Analysis.Complex.HasPrimitives",
+        "Mathlib.Analysis.Complex.Liouville",
+        "Mathlib.Analysis.Complex.TaylorSeries",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.BorelCaratheodory"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ExpPoly.lean",
+      "upstream_sha256": "9f0746ffb029dbbb071dbfcca3b12660b4c459ec6789f4d99e83c1b32eddb3f0"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly.Growth",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ExpPoly/Growth.lean",
+      "lines": 387,
+      "sha256": "07248e3c9192712a5994728ed6e0d9f8fb483b398a093f114f8e0b787a8dd1de",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ExpPoly/Growth.lean",
+      "upstream_sha256": "07248e3c9192712a5994728ed6e0d9f8fb483b398a093f114f8e0b787a8dd1de"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization.lean",
+      "lines": 523,
+      "sha256": "012e7212ff5809f61ead3792e1eb56839b6652079cdedb0b12a8c4d3374c14d3",
+      "imports": [
+        "Mathlib.Analysis.Convex.Contractible",
+        "Mathlib.Analysis.Meromorphic.NormalForm",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Divisor",
+        "PrimeNumberTheoremAnd.Mathlib.Topology.MetricSpace.Annulus"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization.lean",
+      "upstream_sha256": "012e7212ff5809f61ead3792e1eb56839b6652079cdedb0b12a8c4d3374c14d3"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Growth",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Growth.lean",
+      "lines": 492,
+      "sha256": "05260c35be5067121d448e90f3098034e611798c900ed424dc1dd54276196f55",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.AbsMax",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanBound",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanInverseFactorBound",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanMajorantBound",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.CartanProductBound",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ExpPoly.Growth",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Growth.lean",
+      "upstream_sha256": "05260c35be5067121d448e90f3098034e611798c900ed424dc1dd54276196f55"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Order",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Order.lean",
+      "lines": 325,
+      "sha256": "b6ea09c3d6899d20a4bdda914ecd95d697f98e78025341b833ca11d5f41175ff",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Growth"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Order.lean",
+      "upstream_sha256": "b6ea09c3d6899d20a4bdda914ecd95d697f98e78025341b833ca11d5f41175ff"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean",
+      "lines": 583,
+      "sha256": "e164d69469aafdb0617c6f959b0b1d0825664c1fdb169eda320ba23cb8634f75",
+      "imports": [
+        "Mathlib.Analysis.Meromorphic.TrailingCoefficient",
+        "Mathlib.Analysis.SpecialFunctions.Log.Summable",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Growth",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorHolomorphic",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Dyadic",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean",
+      "upstream_sha256": "e164d69469aafdb0617c6f959b0b1d0825664c1fdb169eda320ba23cb8634f75"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.LocallyUniformLimit",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/LocallyUniformLimit.lean",
+      "lines": 59,
+      "sha256": "183cf35e182c8d5977218ca05e25f7eb4fdb34685cdfa1631122698977492ec8",
+      "imports": [
+        "Mathlib.Analysis.Complex.LocallyUniformLimit"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/LocallyUniformLimit.lean",
+      "upstream_sha256": "183cf35e182c8d5977218ca05e25f7eb4fdb34685cdfa1631122698977492ec8"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Norm.lean",
+      "lines": 68,
+      "sha256": "2ef3c5113ea813e4ea8186cfc977b894e18d89a7d0a284125f41f1e1acacb098",
+      "imports": [
+        "Mathlib.Analysis.Complex.Norm"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Norm.lean",
+      "upstream_sha256": "2ef3c5113ea813e4ea8186cfc977b894e18d89a7d0a284125f41f1e1acacb098"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Trigonometric",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Trigonometric.lean",
+      "lines": 52,
+      "sha256": "06551e46c3cd818e0336bf65e4ac5397097acb4b2502c5e04a40b0dd46e7a97e",
+      "imports": [
+        "Mathlib.Analysis.Complex.Trigonometric"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/Trigonometric.lean",
+      "upstream_sha256": "06551e46c3cd818e0336bf65e4ac5397097acb4b2502c5e04a40b0dd46e7a97e"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Basic.lean",
+      "lines": 118,
+      "sha256": "bfade9ca2307b6c487430da99fdba5777cace94c5eafd9dd9553b332c3db3211",
+      "imports": [
+        "Mathlib.Analysis.Complex.CauchyIntegral",
+        "Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Basic.lean",
+      "upstream_sha256": "bfade9ca2307b6c487430da99fdba5777cace94c5eafd9dd9553b332c3db3211"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Growth",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Growth.lean",
+      "lines": 214,
+      "sha256": "1dc05110fe8f370c117b44b512f1ca360d271af8361554e287e50e3829831332",
+      "imports": [
+        "Mathlib.Analysis.Complex.CauchyIntegral",
+        "Mathlib.Analysis.SpecialFunctions.Integrability.Log",
+        "Mathlib.MeasureTheory.Integral.CircleAverage",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.ValueDistribution.LogCounting.Basic",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/ValueDistribution/LogCounting/Growth.lean",
+      "upstream_sha256": "1dc05110fe8f370c117b44b512f1ca360d271af8361554e287e50e3829831332"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.WeierstrassFactor",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/WeierstrassFactor.lean",
+      "lines": 462,
+      "sha256": "708ee42d01623d8069706070abd6d280ca9720da2a7e879c081ef53991725fb4",
+      "imports": [
+        "Mathlib.Analysis.Analytic.Order",
+        "Mathlib.Analysis.Complex.CauchyIntegral",
+        "Mathlib.Analysis.Normed.Group.Bounded",
+        "Mathlib.Analysis.Normed.Module.MultipliableUniformlyOn",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/WeierstrassFactor.lean",
+      "upstream_sha256": "708ee42d01623d8069706070abd6d280ca9720da2a7e879c081ef53991725fb4"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorHolomorphic",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Meromorphic/DivisorHolomorphic.lean",
+      "lines": 31,
+      "sha256": "659acca72481754f11695bb3ffdaad1737a85bdaa31f92466194349d8b9a44a9",
+      "imports": [
+        "Mathlib.Analysis.Complex.CauchyIntegral",
+        "Mathlib.Analysis.Meromorphic.Divisor"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Meromorphic/DivisorHolomorphic.lean",
+      "upstream_sha256": "659acca72481754f11695bb3ffdaad1737a85bdaa31f92466194349d8b9a44a9"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.Meromorphic.DivisorSupport",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Meromorphic/DivisorSupport.lean",
+      "lines": 137,
+      "sha256": "fd1f0e1bbb4ca0d93b273b2cc301277b7084180d989e47a71796dd146db0cac1",
+      "imports": [
+        "Mathlib.Analysis.Meromorphic.Divisor",
+        "Mathlib.Data.Set.Countable",
+        "Mathlib.Data.Set.Finite.Basic",
+        "Mathlib.Topology.Compactness.Compact",
+        "Mathlib.Topology.Compactness.Lindelof"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/Meromorphic/DivisorSupport.lean",
+      "upstream_sha256": "fd1f0e1bbb4ca0d93b273b2cc301277b7084180d989e47a71796dd146db0cac1"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.CompletedXi",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/CompletedXi.lean",
+      "lines": 78,
+      "sha256": "876304a59f0f4cd591d0a885b97ef21e073d19f02790849de3a39f44bf7ffc06",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Deligne",
+        "Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.ZetaFunctionalEquation"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/CompletedXi.lean",
+      "upstream_sha256": "876304a59f0f4cd591d0a885b97ef21e073d19f02790849de3a39f44bf7ffc06"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Complex.LogBounds",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+      "lines": 260,
+      "sha256": "fbf87552005e163d104d8cca8b6077589d661d4845e9b139dede275a040bd848",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Complex.LogBounds"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Complex/LogBounds.lean",
+      "upstream_sha256": "fbf87552005e163d104d8cca8b6077589d661d4845e9b139dede275a040bd848"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Exp",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Exp.lean",
+      "lines": 51,
+      "sha256": "a8228ccf1321af80c613c43ffa5868e7cd487f0e5d142c2ed5bc8b355af9ec05",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Exp"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Exp.lean",
+      "upstream_sha256": "a8228ccf1321af80c613c43ffa5868e7cd487f0e5d142c2ed5bc8b355af9ec05"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.GammaStirlingAux",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Gamma/GammaStirlingAux.lean",
+      "lines": 101,
+      "sha256": "a2caea631d99c3983b93a700c05ef628e43206ff85df93636ec2b36916002679",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Gamma/GammaStirlingAux.lean",
+      "upstream_sha256": "a2caea631d99c3983b93a700c05ef628e43206ff85df93636ec2b36916002679"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.IntegralBounds",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Gamma/IntegralBounds.lean",
+      "lines": 105,
+      "sha256": "dc81062e1fe9be0839cdf74b5b16dd886f9acc050fe6dfa33cccb47819404fab",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Gamma/IntegralBounds.lean",
+      "upstream_sha256": "dc81062e1fe9be0839cdf74b5b16dd886f9acc050fe6dfa33cccb47819404fab"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.StripBounds",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Gamma/StripBounds.lean",
+      "lines": 705,
+      "sha256": "ea5a701e53964c60401e1ed00376557fa382e5e8ef8989a15ea752bb8ef40c54",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Deligne",
+        "Mathlib.Analysis.SpecialFunctions.Stirling",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.GammaStirlingAux",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.IntegralBounds",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.GammaBounds"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Gamma/StripBounds.lean",
+      "upstream_sha256": "ea5a701e53964c60401e1ed00376557fa382e5e8ef8989a15ea752bb8ef40c54"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.GammaBounds",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/GammaBounds.lean",
+      "lines": 261,
+      "sha256": "397333f5962832871c15edf472e244a22d173a35601f51a82f9615035ccdc16f",
+      "imports": [
+        "Mathlib.Algebra.Order.Star.Real",
+        "Mathlib.Analysis.CStarAlgebra.Classes",
+        "Mathlib.Analysis.Complex.RemovableSingularity",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.BohrMollerup",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Deligne",
+        "Mathlib.Analysis.SpecialFunctions.Stirling"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/GammaBounds.lean",
+      "upstream_sha256": "397333f5962832871c15edf472e244a22d173a35601f51a82f9615035ccdc16f"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean",
+      "lines": 69,
+      "sha256": "7bcc3a0a28498bb0d2c38c47ba170f5a472e5e00ebb9238859872cb692dbd2f4",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntegrableOn"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean",
+      "upstream_sha256": "7bcc3a0a28498bb0d2c38c47ba170f5a472e5e00ebb9238859872cb692dbd2f4"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.Dyadic",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Dyadic.lean",
+      "lines": 315,
+      "sha256": "485adc8786e3bb1887d0aa2e28393813ed622dfafccb2bdd7f5c99f06c2c8252",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.Base",
+        "Mathlib.Topology.Algebra.InfiniteSum.Order"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/Dyadic.lean",
+      "upstream_sha256": "485adc8786e3bb1887d0aa2e28393813ed622dfafccb2bdd7f5c99f06c2c8252"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/ExpGrowth.lean",
+      "lines": 200,
+      "sha256": "8c4a1e7a4e70ab37c43226832b73d42ea194325645ce97e1cbe607cf95a8fd8a",
+      "imports": [
+        "Mathlib.Algebra.Order.Floor.Semiring",
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Exp",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/ExpGrowth.lean",
+      "upstream_sha256": "8c4a1e7a4e70ab37c43226832b73d42ea194325645ce97e1cbe607cf95a8fd8a"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/PosLog.lean",
+      "lines": 53,
+      "sha256": "6859adaca57af1bada5c21a3555334b1849b2368797d9622856158b253b090a9",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.PosLog"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Log/PosLog.lean",
+      "upstream_sha256": "6859adaca57af1bada5c21a3555334b1849b2368797d9622856158b253b090a9"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean",
+      "lines": 63,
+      "sha256": "f35f4d598d8d8997d0767d1911e2b415b967a44b1a2c5e37333320549b4fa2c9",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean",
+      "upstream_sha256": "f35f4d598d8d8997d0767d1911e2b415b967a44b1a2c5e37333320549b4fa2c9"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+      "lines": 48,
+      "sha256": "288f20a277b435542df635dc303c283303ece011abbc8dc8f6b68fce566b1aa1",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+      "upstream_sha256": "288f20a277b435542df635dc303c283303ece011abbc8dc8f6b68fce566b1aa1"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntegrableOn",
+      "path": "PrimeNumberTheoremAnd/Mathlib/MeasureTheory/Integral/IntegrableOn.lean",
+      "lines": 24,
+      "sha256": "fc826b689db5e32f2d52d2804c07f3e2662c3b9ef55ced5d6bec3f015e11dac3",
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.IntegrableOn"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/MeasureTheory/Integral/IntegrableOn.lean",
+      "upstream_sha256": "fc826b689db5e32f2d52d2804c07f3e2662c3b9ef55ced5d6bec3f015e11dac3"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+      "path": "PrimeNumberTheoremAnd/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+      "lines": 30,
+      "sha256": "6ead6e30d72884267697d688078bd646ee3926c546b83937a0a89e8ae91fa20f",
+      "imports": [
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+      "upstream_sha256": "6ead6e30d72884267697d688078bd646ee3926c546b83937a0a89e8ae91fa20f"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.AbelSummation",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/AbelSummation.lean",
+      "lines": 68,
+      "sha256": "593e0e79704cc8f00422536257d5fc1f0c88258317a0cebf1ae2125e8e295f12",
+      "imports": [
+        "Mathlib.NumberTheory.AbelSummation"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/AbelSummation.lean",
+      "upstream_sha256": "593e0e79704cc8f00422536257d5fc1f0c88258317a0cebf1ae2125e8e295f12"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZeta",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+      "lines": 318,
+      "sha256": "7b5c22893c06d25a88c9337938b56fc7c6cd81a904bcacc2a32d91eef22de4dd",
+      "imports": [
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Log.Summable",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "Mathlib.NumberTheory.EulerProduct.DirichletLSeries",
+        "Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "Mathlib.Topology.Algebra.InfiniteSum.Field",
+        "Mathlib.Topology.Algebra.InfiniteSum.Order"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZeta.lean",
+      "upstream_sha256": "7b5c22893c06d25a88c9337938b56fc7c6cd81a904bcacc2a32d91eef22de4dd"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelContinuation",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaAbelContinuation.lean",
+      "lines": 213,
+      "sha256": "bea6fcfee6d8789bdf8623c390d031b60d01cc64fa616f56b9400f1d683ef607",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Basic",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Convex",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelKernel",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaPartialSum"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaAbelContinuation.lean",
+      "upstream_sha256": "bea6fcfee6d8789bdf8623c390d031b60d01cc64fa616f56b9400f1d683ef607"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelKernel",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaAbelKernel.lean",
+      "lines": 214,
+      "sha256": "43c5fb443b577aae47c515cac5c685e569ec7b8271b0214ed94fc1eb308a9de2",
+      "imports": [
+        "Mathlib.Analysis.Calculus.ParametricIntegral",
+        "Mathlib.MeasureTheory.Function.Floor",
+        "Mathlib.NumberTheory.LSeries.Nonvanishing",
+        "Mathlib.Topology.MetricSpace.Basic",
+        "PrimeNumberTheoremAnd.Mathlib.Algebra.Order.Floor.Ring",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Basic",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaAbelKernel.lean",
+      "upstream_sha256": "43c5fb443b577aae47c515cac5c685e569ec7b8271b0214ed94fc1eb308a9de2"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaConvexity",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaConvexity.lean",
+      "lines": 171,
+      "sha256": "eee771e22aa4e6dcd93fc7180e22915afedc70831360a2ace85607b32bd74997",
+      "imports": [
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Analysis.SpecificLimits.Normed",
+        "Mathlib.Topology.MetricSpace.Basic",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelContinuation"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaConvexity.lean",
+      "upstream_sha256": "eee771e22aa4e6dcd93fc7180e22915afedc70831360a2ace85607b32bd74997"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaHadamard",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaHadamard.lean",
+      "lines": 504,
+      "sha256": "c1940345f19e64c974545d077f90b84c203a85927ca88e0374eebd3b90c44670",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Calculus.Deriv.Polynomial",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Divisor",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Order",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.CompletedXi",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.ExpGrowth",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaValues",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.ZetaFiniteOrder"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaHadamard.lean",
+      "upstream_sha256": "c1940345f19e64c974545d077f90b84c203a85927ca88e0374eebd3b90c44670"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaPartialSum",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaPartialSum.lean",
+      "lines": 202,
+      "sha256": "76f49760e8eb55d3dd7b86bcdc519aeed89e314ec4e5c1415e7a6eb5d000834c",
+      "imports": [
+        "Mathlib.Analysis.PSeriesComplex",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Continuity",
+        "PrimeNumberTheoremAnd.Mathlib.Algebra.Order.Floor.Ring",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntegrableOn",
+        "PrimeNumberTheoremAnd.Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.AbelSummation",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaAbelKernel"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaPartialSum.lean",
+      "upstream_sha256": "76f49760e8eb55d3dd7b86bcdc519aeed89e314ec4e5c1415e7a6eb5d000834c"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaStripBound",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaStripBound.lean",
+      "lines": 25,
+      "sha256": "dbc96839d177522e05b40d2b63e1fc4f544fcd85556fc4b2ab10a915cb2d2ef9",
+      "imports": [
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaConvexity"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaStripBound.lean",
+      "upstream_sha256": "dbc96839d177522e05b40d2b63e1fc4f544fcd85556fc4b2ab10a915cb2d2ef9"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaValues",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaValues.lean",
+      "lines": 145,
+      "sha256": "2b8f2c2711f442a87796e7672c1ddec71ce35389fbd14edf30f677b99564018d",
+      "imports": [
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.Real.Pi.Irrational",
+        "Mathlib.NumberTheory.Harmonic.ZetaAsymp",
+        "Mathlib.NumberTheory.LSeries.HurwitzZetaValues",
+        "Mathlib.NumberTheory.LSeries.RiemannZeta"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/RiemannZetaValues.lean",
+      "upstream_sha256": "2b8f2c2711f442a87796e7672c1ddec71ce35389fbd14edf30f677b99564018d"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.ZetaFiniteOrder",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/ZetaFiniteOrder.lean",
+      "lines": 757,
+      "sha256": "ae5fb7ae50775d5c3267acf12f20abc12d7661071c22a66e1c841e4712f3e6f5",
+      "imports": [
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.NumberTheory.LSeries.HurwitzZetaValues",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Basic",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Norm",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.Trigonometric",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Exp",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Gamma.StripBounds",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Log.PosLog",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.SpecialFunctions.Pow.Real",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaStripBound"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/ZetaFiniteOrder.lean",
+      "upstream_sha256": "ae5fb7ae50775d5c3267acf12f20abc12d7661071c22a66e1c841e4712f3e6f5"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.ZetaFunctionalEquation",
+      "path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/ZetaFunctionalEquation.lean",
+      "lines": 39,
+      "sha256": "c509b65d04e064d1ecc717ef7d969b17bcc9a92ed1456d65e2fd9c809c6582cd",
+      "imports": [
+        "Mathlib.Analysis.Complex.Basic",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Deligne",
+        "Mathlib.NumberTheory.LSeries.RiemannZeta"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/NumberTheory/LSeries/ZetaFunctionalEquation.lean",
+      "upstream_sha256": "c509b65d04e064d1ecc717ef7d969b17bcc9a92ed1456d65e2fd9c809c6582cd"
+    },
+    {
+      "module": "PrimeNumberTheoremAnd.Mathlib.Topology.MetricSpace.Annulus",
+      "path": "PrimeNumberTheoremAnd/Mathlib/Topology/MetricSpace/Annulus.lean",
+      "lines": 436,
+      "sha256": "c25971a789e548c49e7dbae7cfee97ef4980a2d418805860158ea1e6ce7505c3",
+      "imports": [
+        "Mathlib.Order.Interval.Set.LinearOrder",
+        "Mathlib.Order.SuccPred.IntervalSucc",
+        "Mathlib.Order.SuccPred.Nat",
+        "Mathlib.Topology.MetricSpace.Basic"
+      ],
+      "origin": "PrimeNumberTheoremAnd",
+      "upstream_path": "PrimeNumberTheoremAnd/Mathlib/Topology/MetricSpace/Annulus.lean",
+      "upstream_sha256": "c25971a789e548c49e7dbae7cfee97ef4980a2d418805860158ea1e6ce7505c3"
+    },
+    {
+      "module": "PrimitiveWeirdDef",
+      "path": "PrimitiveWeirdDef.lean",
+      "lines": 31,
+      "sha256": "b899b88cefbf50fcb8550a7628098ebed38e8bf0dce91cd9eacbe5b17038c140",
+      "imports": [
+        "Mathlib.NumberTheory.FactorisationProperties"
+      ],
+      "origin": "FormalConjectures",
+      "upstream_path": "FormalConjectures/ErdosProblems/470.lean",
+      "upstream_sha256": "579dd0c0a255040cbfc688640b953f63ded5d685bea073d229989714a2b691e0"
+    },
+    {
+      "module": "PropagatedGaps",
+      "path": "PropagatedGaps.lean",
+      "lines": 474,
+      "sha256": "33ea4763c179abcd2f18b8c06731d817c521e2b5558df732ef24a695ea189c0d",
+      "imports": [
+        "Mathlib.Analysis.Complex.ExponentialBounds",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.NumberTheory.ArithmeticFunction.Misc",
+        "Mathlib.NumberTheory.Bertrand",
+        "Mathlib.NumberTheory.Chebyshev",
+        "Mathlib.NumberTheory.FactorisationProperties",
+        "Mathlib.Tactic",
+        "PrimitiveWeirdDef"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "RH470",
+      "path": "RH470.lean",
+      "lines": 150,
+      "sha256": "10954b77549c95ac5c8d8525ad5dba979d700083cf8192d623d5be02b45df165",
+      "imports": [
+        "Cases470",
+        "Form470",
+        "VarianceRH470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Riesz470",
+      "path": "Riesz470.lean",
+      "lines": 115,
+      "sha256": "20801c554dfe318c9296902d3d755b139fd65636e19a09d00c7c3cd907c9d375",
+      "imports": [
+        "SchoenfeldRH.Explicit.RealFormula",
+        "Slope470",
+        "Zeros470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "SchoenfeldRH.Explicit.Kernel",
+      "path": "SchoenfeldRH/Explicit/Kernel.lean",
+      "lines": 186,
+      "sha256": "8601d671fbbdad8e345dce1211cd3bd21bb0e27035b6449aa51c2ec3320d6901",
+      "imports": [
+        "Mathlib.Analysis.MellinInversion",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Digamma",
+        "Mathlib.Analysis.SpecialFunctions.JapaneseBracket",
+        "Mathlib.NumberTheory.Harmonic.EulerMascheroni",
+        "Mathlib.NumberTheory.LSeries.Dirichlet",
+        "Mathlib.Tactic",
+        "SchoenfeldRH.Lemmas.p6.Perron"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Explicit/Kernel.lean",
+      "upstream_sha256": "25d837905f864dacf62923ced4fc85317786504af1a8c086d5ee0bad9ae93cbb"
+    },
+    {
+      "module": "SchoenfeldRH.Explicit.LogDeriv",
+      "path": "SchoenfeldRH/Explicit/LogDeriv.lean",
+      "lines": 101,
+      "sha256": "af01d26d625796e58d5b14b2e69df156b942a1ec9ef53e0fd9c4c8d79c6a1d8f",
+      "imports": [
+        "SchoenfeldRH.Lemmas.p4.DigammaAux",
+        "SchoenfeldRH.ZeroSum.Basic"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Explicit/LogDeriv.lean",
+      "upstream_sha256": "07e384ecada90cf42853fce79affe065bc92cb7922ff7dbd79c7c315866cff3c"
+    },
+    {
+      "module": "SchoenfeldRH.Explicit.RealFormula",
+      "path": "SchoenfeldRH/Explicit/RealFormula.lean",
+      "lines": 188,
+      "sha256": "bbbe76803157057998ff3ca8e944fff5fe2d3e9bb6539fa5689d366a1550c26b",
+      "imports": [
+        "SchoenfeldRH.Explicit.LogDeriv",
+        "SchoenfeldRH.Explicit.Weighted",
+        "SchoenfeldRH.Lemmas.p8.TsumIntegrable"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Explicit/Formula.lean",
+      "upstream_sha256": "2ca493ea9067f55f2720cb1068649ad97469b0afbab7897a7849fe0cf85da903"
+    },
+    {
+      "module": "SchoenfeldRH.Explicit.Weighted",
+      "path": "SchoenfeldRH/Explicit/Weighted.lean",
+      "lines": 129,
+      "sha256": "726bc76e08fed4ad8423d583a6a8d051be9527ea166a24878cf05d39ead770f6",
+      "imports": [
+        "SchoenfeldRH.Explicit.Kernel"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Explicit/Weighted.lean",
+      "upstream_sha256": "3f98b41157b0bb982e216e0e1f24f4b8ed4c6350f8ff7458b59eac90843fd55f"
+    },
+    {
+      "module": "SchoenfeldRH.Lemmas.p4.DigammaAux",
+      "path": "SchoenfeldRH/Lemmas/p4/DigammaAux.lean",
+      "lines": 276,
+      "sha256": "ce9b2b5c8a9a9722c5f04cb9b2f2a58f465a3d8b702b52419e06f7f25336c8e6",
+      "imports": [
+        "Mathlib.Analysis.Convex.Deriv",
+        "Mathlib.Analysis.MellinInversion",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Digamma",
+        "Mathlib.Analysis.SpecialFunctions.JapaneseBracket",
+        "Mathlib.NumberTheory.Harmonic.EulerMascheroni",
+        "Mathlib.NumberTheory.LSeries.Dirichlet",
+        "Mathlib.Tactic"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Lemmas/p4/DigammaAux.lean",
+      "upstream_sha256": "39b05106aace9849a8e619ea6fdb8fb65af761654e92a1b01a15b0ce1ed88b74"
+    },
+    {
+      "module": "SchoenfeldRH.Lemmas.p6.Perron",
+      "path": "SchoenfeldRH/Lemmas/p6/Perron.lean",
+      "lines": 217,
+      "sha256": "9450c9a9cdf645e51a926132c5cda97a4484f8b3b4dd7243593593fd938fb76f",
+      "imports": [
+        "Mathlib.Analysis.MellinInversion",
+        "Mathlib.Analysis.SpecialFunctions.JapaneseBracket",
+        "Mathlib.Tactic"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Lemmas/p6/Perron.lean",
+      "upstream_sha256": "0f83a49973e58b6391832dda9bd3499720e06414d87f65362b644df05a97698d"
+    },
+    {
+      "module": "SchoenfeldRH.Lemmas.p8.TsumIntegrable",
+      "path": "SchoenfeldRH/Lemmas/p8/TsumIntegrable.lean",
+      "lines": 37,
+      "sha256": "08598e2c7b595ba0241125c76cf45b01c405a6a69dab641d32a73590729abb2e",
+      "imports": [
+        "Mathlib.Analysis.MellinInversion",
+        "Mathlib.Analysis.SpecialFunctions.JapaneseBracket",
+        "Mathlib.Tactic"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Lemmas/p8/TsumIntegrable.lean",
+      "upstream_sha256": "9a3d44286fb74f0ca3acda2c98c1d893431884e0572d77093cf7d78112bda27b"
+    },
+    {
+      "module": "SchoenfeldRH.Xi.Basic",
+      "path": "SchoenfeldRH/Xi/Basic.lean",
+      "lines": 110,
+      "sha256": "e8ab224aaf1bf45a798e97c657fd30c66d7fc2965f06236be5f08d3ec09cdb60",
+      "imports": [
+        "Mathlib.Analysis.MellinInversion",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Digamma",
+        "Mathlib.Analysis.SpecialFunctions.JapaneseBracket",
+        "Mathlib.NumberTheory.Harmonic.EulerMascheroni",
+        "Mathlib.NumberTheory.LSeries.Dirichlet",
+        "Mathlib.Tactic",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaHadamard"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Xi/Basic.lean",
+      "upstream_sha256": "b0af38999bccf9a79c20970219a1d33107e7a61904b2b563a1b3b54cd5512550"
+    },
+    {
+      "module": "SchoenfeldRH.Xi.Compat",
+      "path": "SchoenfeldRH/Xi/Compat.lean",
+      "lines": 52,
+      "sha256": "8ed2f2af20021d807b9ae92c7f58b36694bfd009438adfef3947f3b3a983e309",
+      "imports": [
+        "SchoenfeldRH.Xi.Basic",
+        "SchoenfeldRH.Xi.Hadamard",
+        "SchoenfeldRH.Xi.LogDeriv"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Xi/Compat.lean",
+      "upstream_sha256": "44f5f89c0e582db09384dc0b0969a38ec6015171e6808d2279ff69d692e743d9"
+    },
+    {
+      "module": "SchoenfeldRH.Xi.Hadamard",
+      "path": "SchoenfeldRH/Xi/Hadamard.lean",
+      "lines": 122,
+      "sha256": "4490aaf41899c0a8bcbe74cb8d45e6fc62adcb7a57dd9f7828cf78b64e1986be",
+      "imports": [
+        "Mathlib.Analysis.MellinInversion",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Digamma",
+        "Mathlib.Analysis.SpecialFunctions.JapaneseBracket",
+        "Mathlib.NumberTheory.Harmonic.EulerMascheroni",
+        "Mathlib.NumberTheory.LSeries.Dirichlet",
+        "Mathlib.Tactic",
+        "PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaHadamard"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Xi/Hadamard.lean",
+      "upstream_sha256": "a1327b17686a4ab8626c3bc09f8085a6cf70b4533853e86e45e7e2d6ed1e4eb2"
+    },
+    {
+      "module": "SchoenfeldRH.Xi.LogDeriv",
+      "path": "SchoenfeldRH/Xi/LogDeriv.lean",
+      "lines": 157,
+      "sha256": "698f92d81808b61c3581665da69901da3d51ea4926303a7ec997142d9dabdfad",
+      "imports": [
+        "Mathlib.Analysis.MellinInversion",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.SpecialFunctions.Gamma.Digamma",
+        "Mathlib.Analysis.SpecialFunctions.JapaneseBracket",
+        "Mathlib.NumberTheory.Harmonic.EulerMascheroni",
+        "Mathlib.NumberTheory.LSeries.Dirichlet",
+        "Mathlib.Tactic",
+        "PrimeNumberTheoremAnd.Mathlib.NumberTheory.LSeries.RiemannZetaHadamard"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/Xi/LogDeriv.lean",
+      "upstream_sha256": "9cbc34bd5239047889c6ec5d6713232f2d4617d716f032beeb84bbc09bcb2770"
+    },
+    {
+      "module": "SchoenfeldRH.ZeroSum.Basic",
+      "path": "SchoenfeldRH/ZeroSum/Basic.lean",
+      "lines": 178,
+      "sha256": "1c94e2b3423f7452be0d6417cae0c9d3d8f40a13f64f892b48a7c9b333f477f6",
+      "imports": [
+        "SchoenfeldRH.Xi.Compat",
+        "SchoenfeldRH.ZeroSum.Defs"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/ZeroSum/Basic.lean",
+      "upstream_sha256": "c074986881347250d421b7a4f73516620e919b5d40dc5e489c9bba68bf0f7085"
+    },
+    {
+      "module": "SchoenfeldRH.ZeroSum.Defs",
+      "path": "SchoenfeldRH/ZeroSum/Defs.lean",
+      "lines": 28,
+      "sha256": "8def68326434f1f1e853349769693fdac78e96f070db24f3f26d90616802cf8f",
+      "imports": [
+        "SchoenfeldRH.Xi.Basic"
+      ],
+      "origin": "SchoenfeldRH",
+      "upstream_path": "SchoenfeldRH/ZeroSum/Defs.lean",
+      "upstream_sha256": "e32e2d32dd721b71da7f9ef9842029d81bef7e6692b01bc9ffd76b6b30b3b69b"
+    },
+    {
+      "module": "Seed470",
+      "path": "Seed470.lean",
+      "lines": 148,
+      "sha256": "e224722ec250c983866ad04871a783f46390ea7bcc70dfd7818b9d914232af6d",
+      "imports": [
+        "DeficientPrefix",
+        "TinyPrimes470",
+        "Weird470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Slope470",
+      "path": "Slope470.lean",
+      "lines": 77,
+      "sha256": "3026cf3e2667ba0e1be5abd063542c3bd88c59ce9a40d5a7b16cf36b86c72e7a",
+      "imports": [
+        "Weird470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Solution",
+      "path": "Solution.lean",
+      "lines": 26,
+      "sha256": "4292ac62805cd2918652fd8c2426b90ef06f3caf64b053e287246838487e3a4d",
+      "imports": [
+        "Mathlib.NumberTheory.FactorisationProperties",
+        "Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "RH470"
+      ],
+      "origin": "Comparator entry point"
+    },
+    {
+      "module": "TinyPrimes470",
+      "path": "TinyPrimes470.lean",
+      "lines": 214,
+      "sha256": "7d2cd2f79b41ef2ca8d279b12181f21b9f3a35776942847fbb468304a537fae1",
+      "imports": [
+        "Mathlib.NumberTheory.LucasPrimality",
+        "Mathlib.Tactic.NormNum.Prime",
+        "Mathlib.Tactic.ReduceModChar"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Tune470",
+      "path": "Tune470.lean",
+      "lines": 89,
+      "sha256": "5767de225874ae6ddc354cf8ec25214daf047ea6cbfbb70153de375f7c2cd00a",
+      "imports": [
+        "Finish470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "VarianceRH470",
+      "path": "VarianceRH470.lean",
+      "lines": 80,
+      "sha256": "b59e8c9043e6c73b1be13207ba46ccf4e8ea33d77af78f6baa37c3db711536d7",
+      "imports": [
+        "Riesz470"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Weird470",
+      "path": "Weird470.lean",
+      "lines": 1804,
+      "sha256": "85a44fd5ccfc62bd1ffb7311c12654760826eccd910ccfea2de3f41cbfb57829",
+      "imports": [
+        "Mathlib.Analysis.Complex.ExponentialBounds",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Mathlib.Analysis.SpecialFunctions.Complex.LogDeriv",
+        "Mathlib.Analysis.SpecialFunctions.ImproperIntegrals",
+        "Mathlib.NumberTheory.ArithmeticFunction.Misc",
+        "Mathlib.NumberTheory.Chebyshev",
+        "Mathlib.NumberTheory.FactorisationProperties",
+        "Mathlib.NumberTheory.LSeries.Dirichlet",
+        "Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "Mathlib.Tactic"
+      ],
+      "origin": "RH470"
+    },
+    {
+      "module": "Zeros470",
+      "path": "Zeros470.lean",
+      "lines": 68,
+      "sha256": "103e2c96faddc5d7e9127d1aea0c4c8a255fc65bde2fefb3519fee55d6c29254",
+      "imports": [
+        "Damped470",
+        "SchoenfeldRH.ZeroSum.Basic"
+      ],
+      "origin": "RH470"
+    }
+  ]
+}

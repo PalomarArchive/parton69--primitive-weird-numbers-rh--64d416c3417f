@@ -1,0 +1,33 @@
+name = "erdos470integration"
+defaultTargets = ["Solution"]
+
+[[lean_lib]]
+name = "RH470"
+roots = ["Bands470", "Cases470", "Damped470", "DeficientChainGrowth", "DeficientCollision", "DeficientContinuation", "DeficientCountedVariance", "DeficientCutBudgets", "DeficientEllipticClosePart1", "DeficientEllipticClose", "DeficientEllipticLink", "DeficientEllipticMiddle", "DeficientEllipticSuffix", "DeficientEllipticTerminal", "DeficientEllipticUpperPart1", "DeficientEllipticUpper", "DeficientEntrance", "DeficientExceptional", "DeficientFifthPrime", "DeficientFifthPrimeElliptic", "DeficientFinalPrime", "DeficientFirstPrime", "DeficientFourthPrime", "DeficientLiteralEntrance", "DeficientMeasure", "DeficientOverlap", "DeficientPrefix", "DeficientPrimeCount", "DeficientSecondPrime", "DeficientSeedAssembly", "DeficientTagRatios", "DeficientTagged", "DeficientTerminal", "DeficientThirdPrime", "DeficientTunedLists", "Finish470", "Form470", "PrimitiveWeirdDef", "PropagatedGaps", "RH470", "Riesz470", "Seed470", "Slope470", "TinyPrimes470", "Tune470", "VarianceRH470", "Weird470", "Zeros470"]
+
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+globs = ["PrimeNumberTheoremAnd.+"]
+[lean_lib.leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "SchoenfeldRH"
+globs = ["SchoenfeldRH.+"]
+[lean_lib.leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "Checks"
+globs = ["Checks.+"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

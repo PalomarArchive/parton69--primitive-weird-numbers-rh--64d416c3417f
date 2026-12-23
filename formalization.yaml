@@ -1,0 +1,147 @@
+version: v0.4
+project:
+  name: Primitive weird numbers with a prescribed number of distinct prime factors
+  description: Assuming the Riemann hypothesis, there are infinitely many primitive weird numbers. For
+    every integer k ≥ 3 the proof constructs a weird number with exactly k distinct prime factors, of
+    the form 2^13 times k − 1 distinct odd primes. Every proper divisor is deficient.
+  authors:
+    - Maurizio Parton
+  responsible_maintainers:
+    - Maurizio Parton
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.NT
+  msc2020:
+    - 11A25
+    - 11N05
+    - 11M26
+sources:
+  - title: Primitive weird numbers with a prescribed number of distinct prime factors
+    authors:
+      - Gianluca Amato
+      - Maximilian F. Hasler
+      - Giuseppe Melfi
+      - Maurizio Parton
+    id: https://hexagonmath.org/2612.06524
+    type: manuscript
+    location: Hexagon submission 2612.06524, 23 December 2026, Theorem 1
+    relationship: formalizes
+    note: The statement includes infinitude. The formal proof varies the analytic argument and the treatment
+      of small k.
+    license: CC-BY-4.0
+  - title: Erdős Problem 470(ii)
+    id: https://www.erdosproblems.com/470
+    relationship: background
+    note: The formal theorem assumes RH. The unconditional question lies outside its scope.
+  - title: On weird and pseudoperfect numbers
+    authors:
+      - S. J. Benkoski
+      - P. Erdős
+    location: Math. Comp. 28 (1974), 617–623
+    relationship: background
+    id: https://www.renyi.hu/~p_erdos/1974-24.pdf
+  - title: On the conditional infiniteness of primitive weird numbers
+    authors:
+      - G. Melfi
+    id: https://doi.org/10.1016/j.jnt.2014.07.024
+    relationship: background
+  - title: Primitive weird numbers having more than three distinct prime factors
+    authors:
+      - G. Amato
+      - M. Hasler
+      - G. Melfi
+      - M. Parton
+    id: https://www.rivmat.unipr.it/fulltext/2016-7-1/pdf/7_Amato.pdf
+    relationship: background
+    location: Riv. Mat. Univ. Parma 7 (2016), 153–163
+  - title: Primitive abundant and weird numbers with many prime factors
+    authors:
+      - G. Amato
+      - M. F. Hasler
+      - G. Melfi
+      - M. Parton
+    id: https://doi.org/10.1016/j.jnt.2019.02.027
+    relationship: background
+  - title: An explicit mean-value estimate for the prime number theorem in intervals
+    authors:
+      - M. Cully-Hugill
+      - A. W. Dudek
+    id: https://doi.org/10.1017/S1446788723000113
+    relationship: background
+  - title: On Goldbach numbers in short intervals
+    authors:
+      - A. Chirre
+      - M. V. Hagen
+    id: https://doi.org/10.1007/s40993-026-00767-6
+    relationship: background
+related_formalizations:
+  - id: https://github.com/AndrewVSutherland/schoenfeld-rh-lean/tree/0e52d7b1a83fb548f6395546828a923a2e3d9627
+    relationship: adapts
+    note: Andrew V. Sutherland, analytic foundations and explicit formula. The selected files use explicit
+      imports and the real-endpoint generalization described in SOURCES.md.
+  - id: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/a4fb6989b07e9c76b511807ae93e33e25b820e9b
+    relationship: builds-on
+    note: 61 unchanged Lean modules from Prime Number Theorem and More, distributed in the analytic source
+      above.
+  - id: https://github.com/google-deepmind/formal-conjectures/blob/d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af/FormalConjectures/ErdosProblems/470.lean
+    relationship: adapts
+    note: Only the definition of primitive weird number and its documentation are extracted. The challenge
+      expands the predicate.
+status:
+  scope: Theorem 1 including its infinitude conclusion, for all k ≥ 3. Mathlib’s RiemannHypothesis is
+    the explicit premise. The proof gives the stated factorization and deficient proper divisors. No unconditional
+    result on infinitude or odd weird numbers is asserted. The separate challenge contains the single
+    intentional comparison hole.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+automation:
+  methods:
+    - method: agent
+      models:
+        - GPT-6
+        - GPT-6.3 Astra
+      framework: ChatGPT and Codex
+      tool_setup: >-
+        AI agents wrote and ported the new Lean code and generated the arithmetic certificates.
+        They also ran the kernel checks and contributed substantially to the mathematical research
+        and manuscript. Reused libraries and adapted proofs are credited in SOURCES.md.
+        The model list records known sessions and may be incomplete.
+      cost:
+        wall_time: not tracked
+        spend_usd: not tracked
+        hardware: Linux and hosted ChatGPT and Codex environments
+      prompting_notes: Prove the prescribed-factor and infinitude statements under the ordinary Riemann
+        hypothesis, remove auxiliary assumptions and check the claim against the paper.
+  spend_usd: not tracked
+  notes: >-
+    The Lean formalization was developed entirely by AI agents through ChatGPT and Codex. Human involvement consisted primarily of research direction, prompting, supervision and partial mathematical review.
+
+    Maurizio Parton is listed as the responsible human author and maintainer of the project. He did not write any of the Lean code.
+fidelity:
+  divergences: The formal proof uses a first Riesz mean at real endpoints and a different grouping of
+    the small-k cases. It proves the full conclusion of Theorem 1. The accompanying computation and every
+    intermediate argument in the article are outside the scope of a line-by-line verification.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: The statement was compared with Theorem 1, elaborated separately with only Mathlib imports and
+    checked locally using Lean, Comparator, con-ron and NanoDa. Comparator used self-generated exports
+    without the additional inner sandbox. Human reading of the informal argument is partial. No independent
+    human review of the entire proof is claimed.
+alignment:
+  namespace: Palomar470
+  statements:
+    - source: Theorem 1, including infinitude
+      lean: Palomar470.main_result
+      module: Solution
+      status: proved
+      note: The entry point pairs RH470.expanded with RH470.infinite. See Checks.Statement and Checks.Verify
+        for a separate elaboration of the same claim.
+acknowledgements: The Lean and Mathlib communities, the Formal Conjectures authors, Andrew V. Sutherland
+  and the Prime Number Theorem and More contributors. SOURCES.md identifies source revisions, adaptations
+  and notices.
